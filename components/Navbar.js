@@ -4,6 +4,7 @@ import { client, urlFor } from '../lib/sanity'
 import SearchBox from './SearchBox'
 
 const NEWS_CATEGORIES = [
+  { label: 'News Wire', href: '/news' },
   { label: 'Breaking News', href: '/category/breaking-news' },
   { label: 'Policy', href: '/category/policy' },
   { label: 'Tech', href: '/category/tech' },
