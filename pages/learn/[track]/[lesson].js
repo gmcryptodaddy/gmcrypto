@@ -55,9 +55,9 @@ export default function LessonPlayer({ trackId, lessonId }) {
           <div className="lesson-hero-meta">{track.title} · {lesson.minutes} min read · {lesson.xp} XP</div>
         </div>
 
-        <LessonContent blocks={lesson.blocks} />
+        <LessonContent key={`c-${lessonId}`} blocks={lesson.blocks} />
 
-        <LessonQuiz trackId={trackId} lesson={lesson} nextInfo={nxt} />
+        <LessonQuiz key={`q-${lessonId}`} trackId={trackId} lesson={lesson} nextInfo={nxt} />
 
         <Footer />
       </div>
