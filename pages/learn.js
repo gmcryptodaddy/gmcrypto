@@ -41,7 +41,7 @@ export default function LearnPage() {
         <div className="learn-hero">
           <h1 className="learn-hero-title">GM Crypto Academy</h1>
           <p className="learn-hero-sub">
-            From “what is Bitcoin?” to spotting narratives early — learn crypto by doing. Earn XP, keep your streak, unlock the next level. No account, no cost.
+            Learn crypto from zero to advanced with free interactive lessons, quizzes, and hands-on practice. From “what is Bitcoin?” to spotting narratives early.
           </p>
         </div>
 
